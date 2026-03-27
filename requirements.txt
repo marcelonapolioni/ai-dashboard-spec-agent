@@ -1,0 +1,2 @@
+# Runtime dependencies for MVP
+# This starter project currently uses only the Python standard library.

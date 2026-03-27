@@ -1,0 +1,6 @@
+from dashboard_spec_agent.cli import run
+
+
+if __name__ == "__main__":
+	raise SystemExit(run())
+

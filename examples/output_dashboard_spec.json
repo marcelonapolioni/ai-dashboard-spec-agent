@@ -1,0 +1,26 @@
+{
+  "title": "Dashboard de Performance de Negocio",
+  "objective": "Traduzir a necessidade em monitoramento acionavel: Quero acompanhar vendas mensais por regiao e categoria, com foco em margem e ticket medio.",
+  "audience": "Gestores de negocio",
+  "kpis": [
+    "Receita total",
+    "Margem",
+    "Ticket medio"
+  ],
+  "filters": [
+    "Regiao",
+    "Categoria",
+    "Mes"
+  ],
+  "visualizations": [
+    "Cards de KPI",
+    "Linha temporal",
+    "Tabela detalhada",
+    "Mapa por regiao",
+    "Barras por categoria"
+  ],
+  "notes": [
+    "Especificacao inicial gerada automaticamente.",
+    "Validar definicoes de KPI e granularidade com stakeholders."
+  ]
+}
